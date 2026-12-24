@@ -3,6 +3,36 @@
 
 **NoteShare** is a full-stack student notes-sharing platform built using the MERN stack. It enables students to upload, discover, and manage academic resources, while administrators review and approve submissions before they become publicly available.
 
+## Application Screenshots
+
+### Login Page
+
+![NoteShare Login](docs/screenshots/login.png)
+
+### Registration Page
+
+![NoteShare Registration](docs/screenshots/registration.png)
+
+### Student Homepage
+
+![Student Homepage](docs/screenshots/student-home.png)
+
+### Student Dashboard
+
+![Student Dashboard](docs/screenshots/students-dashboard.png)
+
+### Admin Dashboard
+
+![Admin Dashboard](docs/screenshots/admin-dashboard.png)
+
+### Explore Notes
+
+![Notes List/Exploring Notes](docs/screenshots/explore-notes.png)
+
+### Upload Notes
+
+![Upload Notes](docs/screenshots/uploadNote-form.png)
+
 ## Features
 
 ### Authentication
